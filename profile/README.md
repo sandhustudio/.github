@@ -5,7 +5,7 @@
 # Sandhu Studio
 
 **Websites and Android, iOS and web apps for businesses.**
-A small studio in Mumbai, India, working with businesses anywhere.
+A web and app studio in Mumbai, India, working with small, medium and large businesses anywhere.
 
 [Website](https://sandhustudio.com) · [Services](https://sandhustudio.com/services) · [Sample designs](https://sandhu-studio-samples.vercel.app) · [hello@sandhustudio.com](mailto:hello@sandhustudio.com)
 
